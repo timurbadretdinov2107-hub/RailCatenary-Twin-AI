@@ -53,6 +53,11 @@ speed of approximately 122.40 m/s (440.63 km/h); at 350 km/h the ratio is 0.7943
 All example parameters and data are illustrative, not measured values or
 recommended settings for an operating line.
 
+![Illustrative ratio of train speed to analytical wave speed](wave_speed_ratio.png)
+
+The figure can be regenerated from the included CSV with `python plot_example.py`
+(optional dependency: matplotlib).
+
 ```python
 from wave_model import estimate_tension
 
