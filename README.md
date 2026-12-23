@@ -21,6 +21,24 @@ physical model to support transparent research on current collection.
 - Time-of-flight inversion for tension with first-order uncertainty propagation.
 - Reproducible CSV parameter sweep and self-tests; Python standard library only.
 
+## Traction calculation
+
+`traction_calc.py` computes a minimum-time run of one train from rest to rest:
+speed profile, running time, energy at the pantograph and current. It accounts
+for force and power limits, basic resistance, grades, curves (700/R), speed
+limits over the full train length and braking curves.
+
+```bash
+python traction_calc.py --self-test
+python traction_calc.py
+python traction_calc.py --csv > traction_run.csv
+```
+
+The example train and route use invented round numbers, not data of a real
+line. Supply voltage is constant; network voltage drop, coasting, regenerative
+braking and interaction between trains are not modelled. Results have not been
+compared with measurements or established traction software.
+
 ## Model
 
 For a taut, uniform, flexible contact wire under small transverse displacements,
